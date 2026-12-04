@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03 07:20",
- "keep_from": "2025-12-03",
+ "updated_at": "2026-12-04 10:41",
+ "keep_from": "2025-12-04",
  "companies": [
   "RFHIC",
   "현대건설",
@@ -860,16 +860,6 @@
    "report_nm": "주요사항보고서(자기주식취득결정)",
    "category": "자기주식",
    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260107000715"
-  },
-  {
-   "rcept_no": "20251203800001",
-   "rcept_dt": "2025-12-03",
-   "corp_code": "00164779",
-   "corp_name": "SK하이닉스",
-   "stock_code": "000660",
-   "report_nm": "[기재정정]타법인주식및출자증권취득결정",
-   "category": "타법인주식 취득·처분",
-   "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251203800001"
   }
  ]
 }
