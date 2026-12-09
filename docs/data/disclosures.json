@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08 20:35",
- "keep_from": "2025-12-08",
+ "updated_at": "2026-12-09 21:17",
+ "keep_from": "2025-12-09",
  "companies": [
   "RFHIC",
   "현대건설",
@@ -31,6 +31,36 @@
   "01078178"
  ],
  "items": [
+  {
+   "rcept_no": "20261209800011",
+   "rcept_dt": "2026-12-09",
+   "corp_code": "00126380",
+   "corp_name": "삼성전자",
+   "stock_code": "005930",
+   "report_nm": "유상증자결정(종속회사의주요경영사항)",
+   "category": "유상증자",
+   "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
+  },
+  {
+   "rcept_no": "20261209800009",
+   "rcept_dt": "2026-12-09",
+   "corp_code": "00126380",
+   "corp_name": "삼성전자",
+   "stock_code": "005930",
+   "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "category": "타법인주식 취득·처분",
+   "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
+  },
+  {
+   "rcept_no": "20261209800008",
+   "rcept_dt": "2026-12-09",
+   "corp_code": "00126380",
+   "corp_name": "삼성전자",
+   "stock_code": "005930",
+   "report_nm": "타법인주식및출자증권취득결정",
+   "category": "타법인주식 취득·처분",
+   "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+  },
   {
    "rcept_no": "20261120800721",
    "rcept_dt": "2026-11-20",
