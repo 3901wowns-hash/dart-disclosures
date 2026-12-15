@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15 00:12",
- "keep_from": "2025-12-15",
+ "updated_at": "2026-12-16 04:58",
+ "keep_from": "2025-12-16",
  "companies": [
   "RFHIC",
   "현대건설",
@@ -31,6 +31,16 @@
   "01078178"
  ],
  "items": [
+  {
+   "rcept_no": "20261215801538",
+   "rcept_dt": "2026-12-15",
+   "corp_code": "00105961",
+   "corp_name": "LG이노텍",
+   "stock_code": "011070",
+   "report_nm": "유형자산취득결정(종속회사의주요경영사항)",
+   "category": "유형자산 취득·처분",
+   "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801538"
+  },
   {
    "rcept_no": "20261210000762",
    "rcept_dt": "2026-12-10",
